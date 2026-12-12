@@ -49,10 +49,6 @@ Buka `http://127.0.0.1:8501`. Untuk mengaktifkan pembuatan mesh, jalankan `pytho
 | `calibrations/` | Contoh berkas kalibrasi untuk pengujian |
 | `config.example.json` | Contoh konfigurasi kamera, port serial, dan parameter pemindaian |
 
-## Ringkasan hasil pengujian
-
-Pada objek Origami Rubber Duck dengan konfigurasi kamera yang dinaikkan dan latar hitam matte, ABGGM menghasilkan rata-rata deviasi cloud-to-mesh terendah sebesar **0,544 mm**, sedangkan GGM menghasilkan RMSE terendah sebesar **0,929 mm**. Angka ini berasal dari satu pemindaian objek pada konfigurasi tersebut.
-
 ## Dokumentasi
 
 - [Panduan instalasi dan penggunaan](QUICK_START.md)
