@@ -3,8 +3,6 @@
 Scanner3D adalah program skripsi untuk pemindai 3D berbiaya rendah berbasis triangulasi laser dan meja putar. Sistem menggunakan kamera USB dan laser garis untuk merekam profil objek dari berbagai sudut, lalu menggabungkannya menjadi point cloud.
 
 **Versi:** v0.2.0  
-**Penulis:** Melvyn Benaya Wijaya  
-**Program Studi:** Teknik Informatika, Universitas Tarumanagara
 
 ## Fitur
 
