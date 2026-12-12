@@ -1,0 +1,60 @@
+{
+  "camera": {
+    "device": "/dev/video4",
+    "width": 1600,
+    "height": 1200,
+    "fps": 10,
+    "buffers": 4,
+    "warmup_s": 2.0,
+    "max_consecutive_bad_frames": 5
+  },
+  "controller": {
+    "port": "/dev/ttyUSB0",
+    "baud": 115200,
+    "timeout_s": 15,
+    "microsteps": 8,
+    "full_steps": 200
+  },
+  "capture": {
+    "views": 200,
+    "direction": 1,
+    "motor_settle_s": 0.5,
+    "laser_settle_s": 0.5,
+    "discard_frames": 5,
+    "camera_controls_confirmed": false
+  },
+  "extract": {
+    "threshold": 30.0,
+    "gaussian_sigma": 0.0,
+    "roi": [
+      350,
+      360,
+      910,
+      585
+    ],
+    "iggm_support": 10.0,
+    "iggm_w_min": 3.0,
+    "iggm_w_max": 15.0,
+    "iggm_length": 24.0,
+    "iggm_scale": 10.0,
+    "abggm_tau": 30.0,
+    "abggm_samples": 64,
+    "abggm_seed": 42,
+    "abggm_weights": [
+      0.125,
+      0.375,
+      0.375,
+      0.125
+    ],
+    "abggm_max_gap": 0
+  },
+  "reconstruction": {
+    "radius_mm": 75.0,
+    "z_min_mm": null,
+    "z_max_mm": null,
+    "voxel_mm": 0.5,
+    "outlier_k": 20,
+    "outlier_std": 2.0,
+    "include_interpolated": false
+  }
+}

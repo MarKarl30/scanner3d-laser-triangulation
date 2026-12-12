@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "laser-scanner-research"
+version = "0.2.0"
+description = "Local laser triangulation scanner: GGM, IGGM and ABGGM"
+requires-python = ">=3.11,<3.14"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "opencv-python-headless>=4.9,<5", "streamlit>=1.40,<2", "pyserial>=3.5,<4", "plotly>=5.20,<8", "pandas>=2.1,<4"]
+
+[project.optional-dependencies]
+notebook = ["notebook>=7,<8", "nbformat>=5,<6"]
+mesh = ["open3d>=0.18,<0.20"]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+laser-scanner = "laser_scanner.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["laser_scanner*"]
+
+[tool.setuptools.package-data]
+laser_scanner = ["roi_canvas/*.html", "roi_canvas/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
